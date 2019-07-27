@@ -1,5 +1,8 @@
-{
- entities: {
+
+    {
+
+    entities: {
+
     users: {
        8: {
            id: 8,
@@ -48,14 +51,17 @@
                 story_id: 1,
              },
      },
- ui: {
+
+     ui: {
      loading: true/false
- },
-  errors: {
-     login: ["Incorrect username/password combo"],
-     signup: ["username taken, password requirements not met"],
-     storyForm: ["story body cannot be blank"],
-     commentForm: ["comment body cannot be blank"],
- },
- session: { currentUserId: 8 }
-}
+     },
+
+      errors: {
+         login: ["Incorrect username/password combo"],
+         signup: ["username taken, password requirements not met"],
+         storyForm: ["story body cannot be blank"],
+         commentForm: ["comment body cannot be blank"],
+     },
+
+     session: { currentUserId: 8 }
+    }
