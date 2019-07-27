@@ -13,6 +13,7 @@ index on username and session token(both unique)
 | column name | datatype | details           |
 |-------------|----------|-------------------|
 | id          | integer  | not null, pk      |
+| title       | string   | not null          |
 | body        | string   | not null          |
 | author_id   | integer  | not null, indexed |
 
@@ -26,6 +27,7 @@ index on author_id (foreign key)
 | author_id         | integer  | not null, indexed |
 | story_id          | integer  | not null, indexed |
 | parent_comment_id | integer  | maybe indexed?    |
+
 index on author_id and story_id(foreign keys) parent_comment_id can be null
 not sure if it needs index
 
