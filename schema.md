@@ -32,4 +32,5 @@ index on author_id and story_id (maybe unique)
 |-------------|------------|----------------------|
 | id          | integer    | not null, pk         |
 | likeable    | references | polymorphic, indexed |
+
 comments and stories will have a polymorphic assoc. with likes as likeable
