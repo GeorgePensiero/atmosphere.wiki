@@ -4,6 +4,7 @@
 # API Endpoints
 
 ## users
+* GET /api/users - shows users page with authored stories
 * POST /api/users - signs up the user
 
 ## session
