@@ -25,11 +25,13 @@ Routes defined in app
 * /story/new
     * storyForm 
         * newStoryContainer
-* /story/edit
+* /story/:story_id/edit
     * storyForm 
         * editStoryContainer
 
-* /story/addComment 
+* /story/:story_id/comments/addComment 
     * CommentForm 
-* /story/editComment
+* /story/:story_id/comments/editComment
     * CommentForm 
+* /story/:story_id/comments
+  *comments show page
