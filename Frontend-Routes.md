@@ -12,24 +12,24 @@ Routes defined in app
     * home page 
 
 * /login
-    * SessionForm (backend route POST /api/session)
+    * SessionForm 
 
 * /signup
-    * LoginForm (backend route POST /api/users)
+    * LoginForm route 
 
 * /users/:user_id
-    * UserShowPage (backend route GET /api/users)
+    * UserShowPage 
         
 * /story/:story_id
-    *storyShowPage (backend route GET /api/stories/:id)
+    *storyShowPage 
 * /story/new
-    * storyForm (POST /api/stories)
+    * storyForm 
         * newStoryContainer
 * /story/edit
-    * storyForm (PATCH /api/stories/:id)
+    * storyForm 
         * editStoryContainer
 
 * /story/addComment 
-    * CommentForm (POST /api/stories/:story_id/comments)
+    * CommentForm 
 * /story/editComment
-    * CommentForm (PATCH /api/stories/:story_id/comments/:id)
+    * CommentForm 
